@@ -1,0 +1,37 @@
+# FedProver Requirements
+# Combined from OpenFedLLM and REAL-Prover
+
+# Core ML frameworks
+torch==2.0.1
+torchvision
+torchaudio
+
+# Transformers and related
+transformers==4.31.0
+peft==0.4.0
+accelerate==0.21.0
+datasets==2.13.0
+bitsandbytes==0.40.2
+trl==0.7.2
+
+# DeepSpeed for distributed training
+deepspeed==0.13.1
+
+# vLLM for inference (REAL-Prover)
+vllm
+
+# Data processing
+sentencepiece
+tqdm
+numpy
+pandas
+pyarrow
+
+# Web framework for LeanSearch-PS server
+flask
+flask-cors
+
+# Other dependencies
+safetensors
+tokenizers
+huggingface-hub

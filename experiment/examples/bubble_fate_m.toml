@@ -1,0 +1,33 @@
+info = "bubble_fate_m_smoke_test"
+
+[model]
+prover_model_id = "realprover"
+prover_model_path = "/XYFS01/HDD_POOL/sysu_qling/sysu_qling_3/tan/FedProver/model/bubble_merged"
+prover_model_params = { temperature = 1.5, max_tokens = 256, top_p = 0.9, logprobs = 1 }
+is_incontext = true
+template = 'qwen'
+use_retrieval = true
+
+[data]
+data_id = "fate_m"
+data_path = "data/fate_m.jsonl"
+
+[search]
+num_samples = 8         # Reduced for bubble (paper: 64)
+max_depth = 8           # Reduced for bubble (paper: 128)
+max_calls = 100         # Reduced for bubble (paper: 1024)
+max_retries = 4         # Reduced for bubble (paper: 64)
+max_nodes = 100         # Reduced for bubble (paper: 1024)
+abandon_if_contain = ["sorry", "admit", "apply?"]
+
+[beam_search_params]
+use_beam_search = false
+beam_width = 3
+
+[mcts_params]
+use_mcts_search = false
+sim_depth = 0
+c_puct = 10.0
+c_score = 1.0
+c_expansion_fail_penalty = 30.0
+max_root_expansion = 5

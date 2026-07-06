@@ -1,0 +1,56 @@
+# =============================================================================
+# FedProver .gitignore
+# =============================================================================
+
+# Large data files
+data/*.parquet
+data/*.jsonl
+
+# Model weights and checkpoints
+model/*/
+output/*/
+
+# Logs
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+*.egg
+
+# Lean build artifacts
+**/.lake/
+**/lake-packages/
+
+# Symlinks to external dependencies
+interactive
+jixia
+lean_test_v4160
+
+# Environment
+.env
+.venv
+
+# IDE
+.vscode/
+.idea/
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Temp files
+/tmp/
+*.tmp
+
+# Large generated files
+*.safetensors
+*.bin
+*.pt
+*.pth
